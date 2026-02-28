@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: var(--nn-bg);
+  color: var(--nn-text);
+  font-family: 'Courier New', Courier, monospace;
+}
